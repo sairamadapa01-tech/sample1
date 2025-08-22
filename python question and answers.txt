@@ -1,0 +1,260 @@
+1. Write & explain the relational operators in Python
+Relational Operators compare two values and return True or False.
+
+Operator		Description		Example (x = 5, y = 3)	Result
+==			Equal to		x == y			False
+!=			Not equal to		x != y			True
+>			Greater than		x > y			True
+<			Less than		x < y			False
+>=			Greater or equal	x >= y			True
+<=			Less or equal		x <= y			False
+	
+2. Logical operators and their truth table in Python
+Logical Operators:
+
+1) and
+
+2) or
+
+3) not
+
+Truth Table:
+
+A	B	A and B 	A or B		not A
+True	True	True		True		False
+True	False	False		True		False
+False	True	False		True		True
+False	False	False		False		True
+
+3. Match-case in Python
+Syntax:
+
+value = 2
+match value:
+    case 1:
+        print("One")
+    case 2:
+        print("Two")
+    case _:
+        print("Default")
+ 
+4. What is a loop? Types in Python
+Loop: A structure that repeats a block of code.
+
+Types:
+
+for loop
+
+while loop
+
+Nested loops
+
+5. Write syntax for if, if-else, if-elif-else
+
+# if
+if condition:
+    statement
+
+# if-else
+if condition:
+    statement
+else:
+    statement
+
+# if-elif-else
+if condition1:
+    statement
+elif condition2:
+    statement
+else:
+    statement
+
+
+6. What is the output of the code?
+
+x = 10
+y = 5
+print(x > y)
+Output: True
+
+7. Output of the following code
+
+5 < 5    → False
+10 < 10  → False
+"hello" == "Hello" → False (case-sensitive)
+7 != 7 → False
+
+
+8. Write code to read 3 numbers and print max and min values
+
+
+a = int(input("Enter 1st number: "))
+b = int(input("Enter 2nd number: "))
+c = int(input("Enter 3rd number: "))
+
+print("Maximum:", max(a, b, c))
+print("Minimum:", min(a, b, c))
+
+9. Read month number and print number of days
+
+month = int(input("Enter month number (1-12): "))
+
+if month == 2:
+    print("28 or 29 days")
+elif month in [4, 6, 9, 11]:
+    print("30 days")
+else:
+    print("31 days")
+
+10. Take a year as input and test for leap year
+
+year = int(input("Enter a year: "))
+
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print("Leap year")
+else:
+    print("Not a leap year")
+
+
+11. Read the day number as input and print week day name using match-case
+
+
+day = int(input("Enter day number (1-7): "))
+
+match day:
+    case 1:
+        print("Monday")
+    case 2:
+        print("Tuesday")
+    case 3:
+        print("Wednesday")
+    case 4:
+        print("Thursday")
+    case 5:
+        print("Friday")
+    case 6:
+        print("Saturday")
+    case 7:
+        print("Sunday")
+    case _:
+        print("Invalid day number")
+12. Read a character and test for vowels
+
+Ch = input("Enter a character: ").lower()
+
+if Ch in ['a', 'e', 'i', 'o', 'u']:
+    print("Vowel")
+else:
+    print("Not a vowel")
+
+   #n = int(input("enter a number"))
+#i = 1
+#while i<=n:
+ #   if i%2==0:
+  #      print("even",i)
+   # else :
+    #    print("odd",i)
+    #i+=1
+
+#n = int(input("enter a number"))
+#i =1
+#sum = 0
+#while i<=n:
+ #   sum+=i
+  #  i+=1
+#print("sum of numbers ",sum)
+
+#n = int(input("enter a number"))
+#i =1
+#while i<=10:
+ #   print(f"{n}*{i}={n*i}")
+  #  i+=1
+
+
+#n = int (input("enter a number"))
+#count = 0000
+#while n>0:
+ #   count+=1
+  #  n = n//10
+   # print(count)
+
+#a = int(input("enter a number"))
+#b= int(input("enter a number"))
+#c = int(input("enter a number"))
+
+#print("maxium",max(a,b,c))
+#print("minimum",min(a,b,c))
+
+#montn = int(input("enter a number(1-12);"))
+#if montn ==2:
+ #   print("28 or 29 days")
+#if montn in (4,6,9,11):
+  #  print("30 days" )
+#else :
+ #   print("31 days")
+
+#year = int(input("enter a year"))
+#if (year %4==0 and year %100!=0) or (year %400==0):
+ #   print("leap year=",year)
+##   print("not a leap year ",year)
+
+
+'''day = int (input("enter a day number;"))
+match day:
+    
+    case 1:
+        print("monday")
+    case 2:
+        print("tuesday")
+    case 3:
+        print("wednesday")
+    case 4:
+        print("thursday")
+    case 5:
+        print("friday")
+    case 6:
+        print("saturday")
+    case 7 :
+        print("sunday")
+    case _:
+        print("invalid day")'''
+
+'''ch = input("enter a character;").lower()
+
+if ch in ('a','e','i','o','u'):
+    print("vowel")
+else :
+    print("not vowel")'''
+#incrementing loop 
+ #n = int(input("enter a number"))
+#f = 2
+#for i in range (1,n+1):
+ #   f = f*i
+
+
+#n = int(input("Enter a number: "))
+#sum = 0  
+
+#while n!=0:
+ #   rem = n%10
+  #  if rem%2!=0:
+   #     sum = sum + rem 
+    #n=n//10
+#print("odd=",sum)
+
+
+# find the values 
+#a=20
+
+#for i in range (2,a,4):
+ #   print(i)
+
+#n = int(input("Enter a number: "))
+#total = 0
+#while n > 0:
+ #   digit = n % 10
+  #  total = total + digit
+   # n = n // 10
+#print("Sum of digits:", total)
+
+
